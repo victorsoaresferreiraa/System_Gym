@@ -1,0 +1,44 @@
+# Ambiente virtual Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Arquivos de configuração e ambiente
+.env
+*.log
+*.pot
+*.pyc
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+*.migrations/
+*.db
+
+# uv
+uv.lock
+
+# Node.js / React
+node_modules/
+build/
+dist/
+.env.local
+.env.development
+.env.production
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.swp
+*.swo
+*.bak
+*.tmp

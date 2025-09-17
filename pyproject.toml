@@ -1,0 +1,16 @@
+[project]
+name = "system_gym"
+version = "0.1.0"
+description = "Sistema para treinos personalizados com Django"
+authors = [{ name = "Victor Soares Ferreira" }]
+dependencies = [
+    "django",
+    "djangorestframework",
+    "django-allauth",
+    "psycopg2-binary",
+    "python-decouple"
+]
+
+[build-system]
+requires = ["uv"]
+build-backend = "uv.build"
